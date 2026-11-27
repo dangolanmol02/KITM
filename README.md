@@ -1,7 +1,22 @@
 # KITM
-```
-Founded with the requirements of the current world of Business & Information Technology industries in mind, the Kantipur Institute of Technology & Management is an establishment that focuses entirely on providing high-quality academic and vocational education to create high-value professionals. KITM is an institution whose founding members come from successful ventures and, hence are perfectly aware of what the industry needs in the years to come.
+KITM is also known as Kantipur Institute of Technology and Management.It is affilated with Rajarshi Janak University(RJU).
+## Available Courses 
+* BSC.CSIT
+* BCA
+* BBA
+* MBA
 
-KITM boasts a faculty team of expert educators who have been successful professionals in their respective fields ensuring that the students affiliated with our institution get the best academic and professional education possible. Besides the courses prescribed by Rajarishi Janak University, KITM also offers students a unique opportunity to grow with our non-credit programs to develop soft and hard skills for their success in the workplace.
-```
+## Scholarship  Structure
+### For BSC.CSIT
+If you top your semester exam then you will get 100% discount.
+And from top 2 up to 5 students gets 45% discount.
+
+### For BCA
+Only the semester topper get 100% scholarship.
+
+### For Further info:
+Check out this link: 
+[KITM](https://kitm.edu.np/about)
+
+
 
